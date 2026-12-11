@@ -16,5 +16,5 @@ jobs:
         with:
           ruby-version: '3.3'
       - run: sudo apt-get update && sudo apt-get install --yes libmagic-dev
-      - run: gem install --no-document pdd
+      - run: gem install pdd --version 0.24.2 --no-document
       - run: pdd -f /dev/null
