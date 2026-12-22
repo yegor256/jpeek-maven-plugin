@@ -1,4 +1,9 @@
-## How to use?
+<!--
+SPDX-FileCopyrightText: 2020 Yegor Bugayenko
+SPDX-License-Identifier: MIT
+-->
+
+# How to use?
 
 Add the plugin execution to your `pom.xml`:
 
@@ -26,6 +31,6 @@ Add the plugin execution to your `pom.xml`:
 
 Or run it from the command-line:
 
-```
+```sh
 mvn org.jpeek:jpeek-maven-plugin:1.0-SNAPSHOT:analyze
 ```
