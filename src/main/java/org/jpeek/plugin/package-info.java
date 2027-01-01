@@ -21,6 +21,10 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  */
+/*
+ * SPDX-FileCopyrightText: 2020 Yegor Bugayenko
+ * SPDX-License-Identifier: MIT
+ */
 
 /**
  * JPeek web.

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Yegor Bugayenko
+# SPDX-License-Identifier: MIT
+
 ---
 name: pdd
 on:
@@ -11,7 +14,7 @@ jobs:
   pdd:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'

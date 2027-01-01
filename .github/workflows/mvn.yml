@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Yegor Bugayenko
+# SPDX-License-Identifier: MIT
+
 ---
 name: mvn
 on:
@@ -15,12 +18,13 @@ jobs:
         os: [ubuntu-24.04, windows-2022, macos-15]
         java: [11, 17]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
+          problem-matcher: true
           java-version: ${{ matrix.java }}
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: ~/.m2/repository
           key: ${{ runner.os }}-jdk-${{ matrix.java }}-maven-${{ hashFiles('**/pom.xml') }}
